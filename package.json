@@ -1,0 +1,7 @@
+{
+  "name": "dog-yelp-review",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes one line of a dog's Yelp review of living with its owner to /output/entry.txt."
+}
